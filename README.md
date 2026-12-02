@@ -175,10 +175,12 @@ for more details.
 
 ## Credits
 
-`EXT:backendpreviews` was created by David Steeb and is maintained by [b13 GmbH](https://b13.com),
-Stuttgart, Germany. We use it as a basis to add consistent previews for our custom content element
-types.
+Backend Previews was created by David Steeb and is maintained by
+[b13 GmbH](https://b13.com/?utm_source=backendpreviews&utm_medium=readme), Stuttgart, Germany.
+
+We use it as a basis to add consistent previews for our custom content element types.
 
 [Find more TYPO3 extensions we have developed](https://b13.com/useful-typo3-extensions-from-b13-to-you?utm_source=backendpreviews&utm_medium=readme)
-that help us deliver value in client projects. As part of our work, we focus on testing and best
-practices to ensure long-term performance, reliability, and results in all our code.
+that help us deliver value in client projects. As part of our work, we focus on
+testing and best practices to ensure long-term performance, reliability, and
+results in all our code.
