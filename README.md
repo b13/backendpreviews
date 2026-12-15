@@ -21,8 +21,6 @@ Use composer to add this extension to your project
 
 `composer require b13/backendpreviews`
 
-and set it up with `vendor/bin/typo3 extension:setup`.
-
 ## Add Configuration
 
 Add this to your PageTsConfig to include the default Fluid templates provided with this extension:
