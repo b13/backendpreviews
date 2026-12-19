@@ -22,10 +22,11 @@
       "homepage": "https://b13.com"
     }
   ],
-  "homepage": "https://b13.com",
+  "homepage": "https://b13.com/typo3-extensions/backendpreviews?utm_source=packagist&utm_medium=referral&utm_campaign=backendpreviews",
   "support": {
     "issues": "https://github.com/b13/backendpreviews/issues",
-    "source": "https://github.com/b13/backendpreviews"
+    "source": "https://github.com/b13/backendpreviews",
+    "docs": "https://b13.com/typo3-extensions/backendpreviews?utm_source=packagist&utm_medium=referral&utm_campaign=backendpreviews"
   },
   "require": {
     "php": "^8.2",
